@@ -1,0 +1,57 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: >-
+  ACB-TriNet: Asymmetric Convolutions and Triplet
+  Attention for Effective Malware Classification
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Shakil Mahmud
+    family-names: Shuvo
+    email: your.email@example.com
+    affiliation: Your Institution
+    orcid: 'https://orcid.org/0000-0000-0000-0000'
+repository-code: 'https://github.com/yourusername/ACBNet'
+abstract: >-
+  ACB-TriNet is a novel deep learning architecture for
+  malware classification that combines Asymmetric
+  Convolution Blocks (ACB) and Triplet Attention mechanisms
+  with advanced preprocessing and training strategies. This
+  work achieves state-of-the-art performance on the MalImg
+  benchmark dataset, winning the Best Technical Paper Award
+  at ICETCS 2025.
+keywords:
+  - malware classification
+  - deep learning
+  - computer vision
+  - cybersecurity
+  - attention mechanism
+  - asymmetric convolution
+  - triplet attention
+  - image classification
+license: MIT
+version: 1.0.0
+date-released: '2025-01-01'
+preferred-citation:
+  type: conference-paper
+  authors:
+    - given-names: Shakil Mahmud
+      family-names: Shuvo
+      email: your.email@example.com
+      affiliation: Your Institution
+  title: >-
+    ACB-TriNet: Asymmetric Convolutions and Triplet
+    Attention for Effective Malware Classification
+  conference:
+    name: >-
+      International Conference on Emerging Trends in
+      Cybersecurity
+  year: 2025
+  location:
+    name: United Kingdom
+  notes: 'Best Technical Paper Award'
+
